@@ -1,9 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0E1012">
+<meta name="theme-color" content="#F7F8FA">
+<script>
+/* theme: default White (Light); saved choice in localStorage sr1_theme ('light' | 'dark') */
+(function(){var t='light';try{var s=localStorage.getItem('sr1_theme');if(s==='dark'||s==='light')t=s;}catch(e){}
+document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0E1012':'#F7F8FA');})();
+</script>
 <meta name="robots" content="noindex">
 <title>SR1 Media · Video Tracker</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2226%22%20fill%3D%22%23333333%22%2F%3E%3Cg%20transform%3D%22translate(0%20-11)%22%3E%3Cpath%20d%3D%22M64%2062L116%2092L64%20122L12%2092Z%22%20fill%3D%22%23C8FF4D%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23C8FF4D%22%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2286.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2282.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2278.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2274.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2271.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2267.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2263.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2259.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2214.6%22%20cy%3D%2256.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2283.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2279.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2275.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2271.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2268.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2264.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2260.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2256.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2219.8%22%20cy%3D%2253.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2280.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2276.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2272.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2268.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2265.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2261.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2257.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2253.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2250.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2277.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2273.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2269.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2265.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2262.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2258.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2254.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2250.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2230.2%22%20cy%3D%2247.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2274.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2270.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2266.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2262.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2259.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2255.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2251.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2247.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2235.4%22%20cy%3D%2244.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2271.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2267.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2263.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2259.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2256.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2252.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2248.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2244.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2240.6%22%20cy%3D%2241.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2268.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2264.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2260.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2256.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2253.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2249.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2245.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2241.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2245.8%22%20cy%3D%2238.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2265.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2261.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2257.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2253.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2250.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2246.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2242.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2238.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2251%22%20cy%3D%2235.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2262.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2258.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2254.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2250.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2247.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2243.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2239.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2235.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2256.2%22%20cy%3D%2232.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2259.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2255.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2251.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2247.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2244.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2240.35%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2236.6%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2232.85%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3Cellipse%20cx%3D%2261.4%22%20cy%3D%2229.1%22%20rx%3D%221.15%22%20ry%3D%221.75%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M104.56%2063.5L99.83%2065.26L99.83%2059.41L105.51%2055.27L109.29%2057.46L109.29%2084.76L104.56%2082.03ZM108.72%2079.63L113.45%2082.36L109.29%2084.76L104.56%2082.03ZM109.29%2084.76L109.29%2057.46L113.45%2055.06L113.45%2082.36ZM109.29%2057.46L105.51%2055.27L109.66%2052.87L113.45%2055.06ZM109.66%2052.87L103.99%2057.01L99.83%2059.41L105.51%2055.27ZM103.99%2057.01L103.99%2062.86L99.83%2065.26L99.83%2059.41ZM103.99%2062.86L108.72%2061.1L104.56%2063.5L99.83%2065.26ZM108.72%2061.1L108.72%2079.63L104.56%2082.03L104.56%2063.5Z%22%20fill%3D%22%23C8FF4D%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.5%22%20stroke-linejoin%3D%22round%22%20fill-rule%3D%22nonzero%22%2F%3E%3Cpath%20d%3D%22M62%2030.16L75.51%2037.96L75.51%2043.81L66.06%2038.35L66.06%2042.25L75.51%2047.71L75.51%2065.26L62%2057.46L62%2051.61L71.46%2057.07L71.46%2053.17L62%2047.71ZM66.16%2027.76L79.67%2035.56L75.51%2037.96L62%2030.16ZM79.67%2035.56L79.67%2041.41L75.51%2043.81L75.51%2037.96ZM75.51%2043.81L66.06%2038.35L70.21%2035.95L79.67%2041.41ZM70.21%2035.95L70.21%2039.85L66.06%2042.25L66.06%2038.35ZM70.21%2039.85L79.67%2045.31L75.51%2047.71L66.06%2042.25ZM79.67%2045.31L79.67%2062.86L75.51%2065.26L75.51%2047.71ZM75.51%2065.26L62%2057.46L66.16%2055.06L79.67%2062.86ZM62%2057.46L62%2051.61L66.16%2049.21L66.16%2055.06ZM66.16%2049.21L75.62%2054.67L71.46%2057.07L62%2051.61ZM71.46%2057.07L71.46%2053.17L75.62%2050.77L75.62%2054.67ZM71.46%2053.17L62%2047.71L66.16%2045.31L75.62%2050.77ZM62%2047.71L62%2030.16L66.16%2027.76L66.16%2045.31Z%22%20fill%3D%22%23C8FF4D%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.5%22%20stroke-linejoin%3D%22round%22%20fill-rule%3D%22nonzero%22%2F%3E%3Cpath%20d%3D%22M80.92%2068.38L80.92%2041.08L94.43%2048.88L94.43%2065.45L91.73%2066.82L94.43%2076.18L89.84%2073.53L87.4%2064.32L84.97%2062.92L84.97%2070.72ZM80.92%2068.38L80.92%2041.08L85.08%2038.68L85.08%2065.98ZM85.08%2038.68L98.59%2046.48L94.43%2048.88L80.92%2041.08ZM98.59%2046.48L98.59%2063.05L94.43%2065.45L94.43%2048.88ZM94.43%2065.45L91.73%2066.82L95.88%2064.42L98.59%2063.05ZM95.88%2064.42L98.59%2073.78L94.43%2076.18L91.73%2066.82ZM94.43%2076.18L89.84%2073.53L93.99%2071.13L98.59%2073.78ZM89.84%2073.53L87.4%2064.32L91.56%2061.92L93.99%2071.13ZM87.4%2064.32L84.97%2062.92L89.13%2060.52L91.56%2061.92ZM89.13%2060.52L89.13%2068.32L84.97%2070.72L84.97%2062.92ZM84.97%2070.72L80.92%2068.38L85.08%2065.98L89.13%2068.32ZM84.97%2049.27L90.38%2052.39L90.38%2060.19L84.97%2057.07ZM89.13%2054.67L94.53%2057.79L90.38%2060.19L84.97%2057.07ZM90.38%2060.19L90.38%2052.39L94.53%2049.99L94.53%2057.79ZM90.38%2052.39L84.97%2049.27L89.13%2046.87L94.53%2049.99ZM89.13%2046.87L89.13%2054.67L84.97%2057.07L84.97%2049.27Z%22%20fill%3D%22%23C8FF4D%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.5%22%20stroke-linejoin%3D%22round%22%20fill-rule%3D%22nonzero%22%2F%3E%3Cpath%20d%3D%22M108.72%2061.1L103.99%2062.86L103.99%2057.01L109.66%2052.87L113.45%2055.06L113.45%2082.36L108.72%2079.63Z%22%20fill%3D%22%23333333%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.75%22%20stroke-linejoin%3D%22miter%22%20fill-rule%3D%22evenodd%22%2F%3E%3Cpath%20d%3D%22M66.16%2027.76L79.67%2035.56L79.67%2041.41L70.21%2035.95L70.21%2039.85L79.67%2045.31L79.67%2062.86L66.16%2055.06L66.16%2049.21L75.62%2054.67L75.62%2050.77L66.16%2045.31Z%22%20fill%3D%22%23333333%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.75%22%20stroke-linejoin%3D%22miter%22%20fill-rule%3D%22evenodd%22%2F%3E%3Cpath%20d%3D%22M85.08%2065.98L85.08%2038.68L98.59%2046.48L98.59%2063.05L95.88%2064.42L98.59%2073.78L93.99%2071.13L91.56%2061.92L89.13%2060.52L89.13%2068.32ZM89.13%2046.87L94.53%2049.99L94.53%2057.79L89.13%2054.67Z%22%20fill%3D%22%23333333%22%20stroke%3D%22%23C8FF4D%22%20stroke-width%3D%22.75%22%20stroke-linejoin%3D%22miter%22%20fill-rule%3D%22evenodd%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
@@ -16,7 +21,7 @@
   --bg:#0E1012; --card:#15181C; --elev:#1D2127; --elev2:#252a31;
   --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
   --text:#EEF1F4; --muted:#98a1ad; --dim:#69727e;
-  --lime:#C8FF4D; --lime-ink:#10140A; --lime-a:rgba(200,255,77,.12); --lime-b:rgba(200,255,77,.35);
+  --lime:#C8FF4D; --lime-t:#C8FF4D; --lime-ink:#10140A; --lime-a:rgba(200,255,77,.12); --lime-b:rgba(200,255,77,.35);
   --amber:#FFB547; --amber-a:rgba(255,181,71,.14); --red:#FF6B5E; --red-a:rgba(255,107,94,.14);
   --sans:"Inter","Noto Sans Bengali","Segoe UI",system-ui,-apple-system,sans-serif;
   --display:"Space Grotesk","Inter","Noto Sans Bengali",system-ui,sans-serif;
@@ -60,12 +65,12 @@ kbd{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid v
 .btn:disabled{opacity:.5;cursor:default}
 .btn.primary{background:var(--lime);border-color:var(--lime);color:var(--lime-ink);font-weight:700}
 .btn.primary:hover{background:#d6ff74;border-color:#d6ff74}
-.btn.accent{border-color:var(--lime-b);color:var(--lime);background:var(--lime-a)}
+.btn.accent{border-color:var(--lime-b);color:var(--lime-t);background:var(--lime-a)}
 .btn.accent:hover{background:rgba(200,255,77,.2)}
 .btn.sm{height:30px;padding:0 11px;font-size:12px;border-radius:8px}
 .btn.danger{border-color:rgba(255,107,94,.4);color:var(--red);background:var(--red-a)}
 .btn.ghost{background:transparent}
-.btn.done{border-color:var(--lime-b);color:var(--lime);background:transparent}
+.btn.done{border-color:var(--lime-b);color:var(--lime-t);background:transparent}
 
 main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))}
 .sec-h{display:flex;align-items:center;gap:10px;margin:0 0 12px}
@@ -78,21 +83,21 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 .qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
 .qcard{position:relative;display:flex;flex-direction:column;gap:10px;padding:14px 14px 12px;background:linear-gradient(180deg,rgba(200,255,77,.06),rgba(200,255,77,0) 60%),var(--card);border:1px solid var(--lime-b);border-radius:14px;cursor:pointer;transition:transform .15s,border-color .15s}
 .qcard:hover{transform:translateY(-2px);border-color:var(--lime)}
-.qcard .why{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.qcard .why{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--lime-t)}
 .qcard .why .age{text-transform:none;letter-spacing:0;font-weight:500}
 .qcard .ttl{font-family:var(--display);font-size:15px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .qcard .hint{font-size:12px;color:var(--muted)}
 .qcard .qa{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:auto}
 .qcard .qa .grow{flex:1}
 .clear{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px dashed var(--line2);border-radius:14px;color:var(--muted);background:var(--card)}
-.clear .ok{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lime-a);color:var(--lime)}
+.clear .ok{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lime-a);color:var(--lime-t)}
 
 /* stats + strip */
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
 .kpi{padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .kpi small{display:block;color:var(--muted);font-size:12px}
 .kpi b{font-family:var(--display);font-size:26px;font-weight:600;line-height:1.15;letter-spacing:-.02em}
-.kpi.warn b{color:var(--amber)}.kpi.hot b{color:var(--lime)}
+.kpi.warn b{color:var(--amber)}.kpi.hot b{color:var(--lime-t)}
 .strip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin;scrollbar-color:var(--elev2) transparent;margin-bottom:6px}
 .stp{flex:1 0 auto;min-width:96px;display:flex;flex-direction:column;gap:6px;text-align:left;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative;transition:border-color .15s,background .15s}
 .stp:hover{border-color:var(--line2);background:var(--elev)}
@@ -119,7 +124,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 .seg{display:inline-flex;padding:3px;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:11px}
 .seg button{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border:0;border-radius:8px;background:none;color:var(--muted);font-size:12.5px;font-weight:600}
 .seg button.active{background:var(--elev2);color:var(--text);box-shadow:0 0 0 1px var(--line2)}
-.seg button.active svg{color:var(--lime)}
+.seg button.active svg{color:var(--lime-t)}
 .count-line{font-size:12.5px;color:var(--muted);margin:0 0 10px}
 
 /* list rows */
@@ -142,10 +147,10 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 .age.hot{color:var(--red);background:var(--red-a);border:1px solid rgba(255,107,94,.4);border-radius:8px;padding:2px 8px}
 .assets{display:flex;flex-wrap:wrap;gap:6px}
 .asset{display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:8px;border:1px solid var(--line2);background:var(--elev);font-size:12px;font-weight:600;text-decoration:none;color:var(--text);transition:border-color .15s,background .15s}
-.asset:hover{border-color:var(--lime-b);color:var(--lime)}
+.asset:hover{border-color:var(--lime-b);color:var(--lime-t)}
 .asset.off{opacity:.3;pointer-events:none;border-style:dashed}
 .c-act{display:flex;gap:6px;justify-content:flex-end}
-.gosent{font-size:11px;font-weight:700;color:var(--lime);font-family:var(--mono)}
+.gosent{font-size:11px;font-weight:700;color:var(--lime-t);font-family:var(--mono)}
 .mlabel{display:none}
 
 /* board */
@@ -166,7 +171,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 /* states */
 .empty,.lock{padding:56px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line2);border-radius:16px;background:var(--card)}
 .empty h3,.lock h3{margin:10px 0 4px;font-family:var(--display);color:var(--text);font-size:17px}
-.lock .li{width:52px;height:52px;border-radius:16px;margin:0 auto;display:grid;place-items:center;background:var(--lime-a);color:var(--lime)}
+.lock .li{width:52px;height:52px;border-radius:16px;margin:0 auto;display:grid;place-items:center;background:var(--lime-a);color:var(--lime-t)}
 .lock svg.ic{width:24px;height:24px}
 .skel{height:68px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(100deg,var(--card) 30%,var(--elev) 50%,var(--card) 70%);background-size:300% 100%;animation:sh 1.3s infinite linear}
 @keyframes sh{from{background-position:100% 0}to{background-position:0 0}}
@@ -189,17 +194,17 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 .step:first-child::before{display:none}
 .step .nd{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--elev2);background:var(--card);display:grid;place-items:center;position:relative;z-index:1;flex:none}
 .step.done{color:var(--muted)}.step.done::before{background:var(--lime-b)}
-.step.done .nd{background:var(--lime-a);border-color:var(--lime-b);color:var(--lime)}
+.step.done .nd{background:var(--lime-a);border-color:var(--lime-b);color:var(--lime-t)}
 .step.cur{color:var(--text);font-weight:700}.step.cur::before{background:var(--lime-b)}
 .step.cur .nd{border-color:var(--lime);background:var(--lime);box-shadow:0 0 0 4px var(--lime-a)}
 .step .nd svg{width:10px;height:10px;stroke-width:3}
-.step .gt{margin-left:auto;font-size:10px;letter-spacing:.06em;font-weight:700;color:var(--lime);text-transform:uppercase}
+.step .gt{margin-left:auto;font-size:10px;letter-spacing:.06em;font-weight:700;color:var(--lime-t);text-transform:uppercase}
 .agrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .agrid .asset{height:40px;justify-content:flex-start;padding:0 12px;font-size:13px}
 .kv{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;font-size:13px}
 .kv dt{color:var(--muted)}.kv dd{margin:0;word-break:break-word}
 .hist{padding:12px 14px;border:1px solid var(--line);background:var(--elev);border-radius:12px;font-size:13px}
-.hist .when{font-family:var(--mono);font-size:12px;color:var(--lime);margin-bottom:4px}
+.hist .when{font-family:var(--mono);font-size:12px;color:var(--lime-t);margin-bottom:4px}
 .df{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px calc(14px + var(--safe-b));border-top:1px solid var(--line);background:var(--card)}
 .df .btn{flex:1 1 auto;height:42px}
 .df .btn.on{outline:2px solid var(--lime);outline-offset:1px}
@@ -242,6 +247,102 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
+/* theme toggle button */
+.btn.icon-btn{width:38px;height:38px;padding:0;flex:none;border-radius:10px}
+.btn.icon-btn svg.ic{width:18px;height:18px}
+
+/* ===================== White (Light) theme — default ===================== */
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#F7F8FA; --card:#FFFFFF; --elev:#F3F5F7; --elev2:#E9ECF0;
+  --line:#E5E7EB; --line2:rgba(17,19,21,.14);
+  --text:#111315; --muted:#525866; --dim:#6B7280;
+  --lime:#C8FF4D; --lime-t:#3F6212; --lime-ink:#111315; --lime-a:rgba(200,255,77,.28); --lime-b:rgba(101,140,20,.45);
+  --amber:#B45309; --amber-a:rgba(245,158,11,.14); --red:#DC2626; --red-a:rgba(220,38,38,.08);
+  --shadow-sm:0 1px 2px rgba(17,19,21,.05),0 1px 3px rgba(17,19,21,.04);
+  --shadow-md:0 4px 14px rgba(17,19,21,.07),0 1px 3px rgba(17,19,21,.05);
+}
+:root[data-theme="light"] body{background-image:radial-gradient(900px 380px at 8% -120px,rgba(200,255,77,.20),transparent 70%)}
+:root[data-theme="light"] :focus-visible{outline-color:#3F6212}
+:root[data-theme="light"] .top{background:rgba(255,255,255,.86);border-bottom-color:#E5E7EB;box-shadow:0 1px 0 rgba(17,19,21,.02)}
+:root[data-theme="light"] .brand svg.logo{box-shadow:0 0 0 1px rgba(17,19,21,.08),0 4px 12px rgba(17,19,21,.14)}
+:root[data-theme="light"] .search{background:#FFFFFF;border-color:#E5E7EB;box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .search:focus-within{border-color:rgba(101,140,20,.6);box-shadow:0 0 0 3px rgba(200,255,77,.45)}
+:root[data-theme="light"] kbd{background:#F3F5F7;border-color:#E5E7EB;color:#525866}
+:root[data-theme="light"] .live{background:#7CB518;box-shadow:0 0 0 3px rgba(124,181,24,.2)}
+:root[data-theme="light"] .live.err{background:var(--red);box-shadow:0 0 0 3px var(--red-a)}
+:root[data-theme="light"] .live.off{background:var(--dim);box-shadow:none}
+@keyframes pulseLight{50%{box-shadow:0 0 0 6px rgba(124,181,24,0)}}
+:root[data-theme="light"] .live{animation-name:pulseLight}
+:root[data-theme="light"] .live.err,:root[data-theme="light"] .live.off{animation:none}
+
+:root[data-theme="light"] .btn{background:#FFFFFF;border-color:#D9DDE3;color:#111315;box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .btn:hover{background:#F3F5F7;border-color:rgba(17,19,21,.26)}
+:root[data-theme="light"] .btn.primary{background:#C8FF4D;border-color:#A9DC3A;color:#111315;font-weight:700}
+:root[data-theme="light"] .btn.primary:hover{background:#D6FF74;border-color:#A9DC3A}
+:root[data-theme="light"] .btn.accent{background:#111315;border-color:#111315;color:#C8FF4D;box-shadow:0 2px 8px rgba(17,19,21,.18)}
+:root[data-theme="light"] .btn.accent:hover{background:#26292D;border-color:#26292D}
+:root[data-theme="light"] .btn.danger{background:#FEF2F2;border-color:rgba(220,38,38,.35);color:#B91C1C}
+:root[data-theme="light"] .btn.ghost{background:transparent;box-shadow:none}
+:root[data-theme="light"] .btn.done{background:transparent;border-color:rgba(101,140,20,.5);color:#3F6212}
+
+:root[data-theme="light"] .pill{background:#F3F5F7;border-color:#E5E7EB;color:#525866}
+:root[data-theme="light"] .pill.lime{background:#C8FF4D;border-color:#B5E640;color:#111315}
+
+:root[data-theme="light"] .qcard{background:linear-gradient(180deg,rgba(200,255,77,.22),rgba(200,255,77,0) 62%),#FFFFFF;border-color:rgba(101,140,20,.38);box-shadow:var(--shadow-md)}
+:root[data-theme="light"] .qcard:hover{border-color:#7CB518}
+:root[data-theme="light"] .clear{background:#FFFFFF;border-color:#D9DDE3}
+
+:root[data-theme="light"] .kpi,:root[data-theme="light"] .stp{box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .stp:hover{border-color:#D1D5DB;background:#FBFCFD}
+:root[data-theme="light"] .stp.gate::after{background:#7CB518}
+:root[data-theme="light"] .stp.active{border-color:#7CB518;background:rgba(200,255,77,.30);box-shadow:0 0 0 1px #7CB518 inset,var(--shadow-sm)}
+
+:root[data-theme="light"] .chip{background:#FFFFFF;border-color:#E5E7EB;color:#525866;box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .chip:hover{color:#111315;border-color:#D1D5DB}
+:root[data-theme="light"] .chip.active{background:#C8FF4D;border-color:#B5E640;color:#111315}
+:root[data-theme="light"] .chip .pill{background:#EEF0F3;border-color:transparent;color:#525866}
+:root[data-theme="light"] .chip.active .pill{background:rgba(17,19,21,.12);color:#111315}
+:root[data-theme="light"] .chip.toggle.active{background:#FEF3C7;border-color:rgba(180,83,9,.4);color:#92400E}
+:root[data-theme="light"] .seg{background:#FFFFFF;border-color:#E5E7EB;box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .seg button.active{background:#111315;color:#FFFFFF;box-shadow:none}
+:root[data-theme="light"] .seg button.active svg{color:#C8FF4D}
+
+:root[data-theme="light"] .vrow{box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .vrow:hover{border-color:#D1D5DB;background:#FCFDFD;box-shadow:var(--shadow-md)}
+:root[data-theme="light"] .vrow.gate{border-color:rgba(101,140,20,.40)}
+:root[data-theme="light"] .pg{background:#F3F5F7;color:#111315;border-color:#E5E7EB}
+:root[data-theme="light"] .badge{color:color-mix(in srgb,var(--c) 42%,#111315);background:color-mix(in srgb,var(--c) 18%,#FFFFFF);border-color:color-mix(in srgb,var(--c) 50%,#E5E7EB)}
+:root[data-theme="light"] .age.warn{border-color:rgba(180,83,9,.3)}
+:root[data-theme="light"] .age.hot{border-color:rgba(220,38,38,.3);color:#B91C1C}
+:root[data-theme="light"] .asset{background:#FFFFFF;border-color:#D9DDE3;color:#111315}
+:root[data-theme="light"] .asset:hover{background:rgba(200,255,77,.30);border-color:rgba(101,140,20,.6);color:#1A2E05}
+
+:root[data-theme="light"] .col{background:#F1F3F6;border-color:#E5E7EB}
+:root[data-theme="light"] .colempty{color:#5B6470}
+:root[data-theme="light"] .col.gate{border-color:rgba(101,140,20,.40)}
+:root[data-theme="light"] .kcard{background:#FFFFFF;border-color:#E5E7EB;box-shadow:var(--shadow-sm)}
+:root[data-theme="light"] .kcard:hover{border-color:#D1D5DB}
+
+:root[data-theme="light"] .empty,:root[data-theme="light"] .lock{background:#FFFFFF;border-color:#D9DDE3}
+:root[data-theme="light"] .skel{background:linear-gradient(100deg,#FFFFFF 30%,#EEF0F3 50%,#FFFFFF 70%);background-size:300% 100%}
+:root[data-theme="light"] .banner{color:#991B1B;border-color:rgba(220,38,38,.35)}
+
+:root[data-theme="light"] .scrim{background:rgba(17,19,21,.32)}
+:root[data-theme="light"] .drawer{border-left-color:#E5E7EB;box-shadow:-24px 0 60px rgba(17,19,21,.16)}
+:root[data-theme="light"] .dh .x{background:#F3F5F7;border-color:#E5E7EB}
+:root[data-theme="light"] .step::before{background:#E5E7EB}
+:root[data-theme="light"] .step .nd{border-color:#D1D5DB;background:#FFFFFF}
+:root[data-theme="light"] .step.done::before,:root[data-theme="light"] .step.cur::before{background:#A3C95A}
+:root[data-theme="light"] .step.done .nd{background:rgba(200,255,77,.45);border-color:#9CCB45}
+:root[data-theme="light"] .step.cur .nd{border-color:#7CB518;background:#C8FF4D;box-shadow:0 0 0 4px rgba(200,255,77,.4)}
+:root[data-theme="light"] .hist{background:#F7F8FA;border-color:#E5E7EB}
+
+:root[data-theme="light"] .modal{background:rgba(17,19,21,.38)}
+:root[data-theme="light"] .mbox{border-color:#E5E7EB;box-shadow:0 30px 80px rgba(17,19,21,.22)}
+:root[data-theme="light"] .toast{background:#111315;border-color:#111315;color:#FFFFFF;box-shadow:0 14px 40px rgba(17,19,21,.25)}
+:root[data-theme="light"] .toast.err{background:#FEF2F2;border-color:rgba(220,38,38,.45);color:#991B1B}
+
 </style>
 </head>
 <body>
@@ -257,6 +358,8 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
     <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
     <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5L16 13h5M5.5 5h13L21 13v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-6z"/></symbol>
   </defs>
 </svg>
@@ -276,6 +379,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
       <div class="t"><span class="live off" id="live-dot"></span><span id="clock-time">--:--</span></div>
       <small id="refreshed">Dhaka time · not loaded yet</small>
     </div>
+    <button type="button" id="theme-btn" class="btn icon-btn" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="ic"><use href="#i-moon"/></svg></button>
     <button type="button" id="update-btn" class="btn accent"><svg class="ic"><use href="#i-refresh"/></svg><span id="update-label">Update</span></button>
   </div>
 </header>
@@ -330,14 +434,21 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     return k;
   })();
 
-  var FLOW = ['Video Feed','Feed Done','Script','Image Gen','Image Done','Video Gen','Video Done','Editor','Review (awaiting founder)','Approved','Published'];
+  var FLOW = ['Video Feed','Feed Done','Script','Image Gen','Image Done','Video Gen','Video Done','Editor','Review (awaiting founder)','Published'];
   var STAGES = FLOW.concat(['Archived']);
-  var SHORT = { 'Video Feed':'Feed', 'Review (awaiting founder)':'Review' };
-  var COLOR = { 'Video Feed':'#F472B6','Feed Done':'#C084FC','Script':'#818CF8','Image Gen':'#60A5FA','Image Done':'#22D3EE','Video Gen':'#FBBF24','Video Done':'#FACC15','Editor':'#FB923C','Review (awaiting founder)':'#C8FF4D','Approved':'#4ADE80','Published':'#34D399','Archived':'#8B94A1' };
+  var SHORT = { 'Video Feed':'Feed', 'Review (awaiting founder)':'Ready to publish' };
+  var RTP = 'Review (awaiting founder)';
+  // Sheet stage values -> UI stage. Review/Approved variants all show as "Ready to publish".
+  function normStage(s) {
+    var k = String(s == null ? '' : s).replace(/^\s+|\s+$/g, '').toLowerCase();
+    if (k === 'review' || k.indexOf('review (') === 0 || k === 'ready to publish' || k === 'approved' || k.indexOf('approved (') === 0) return RTP;
+    return s;
+  }
+  var COLOR = { 'Video Feed':'#F472B6','Feed Done':'#C084FC','Script':'#818CF8','Image Gen':'#60A5FA','Image Done':'#22D3EE','Video Gen':'#FBBF24','Video Done':'#FACC15','Editor':'#FB923C','Review (awaiting founder)':'#C8FF4D','Published':'#34D399','Archived':'#8B94A1' };
   var GATE = {
     'Script': { tag:'Script · awaiting GO', hint:'Script is ready. GO sends it to Image Gen.', go:'GO', links:['scriptUrl'] },
     'Image Done': { tag:'Images done · awaiting GO', hint:'Images are ready. GO sends it on to Video Gen.', go:'GO', links:['imagesUrl'] },
-    'Review (awaiting founder)': { tag:'Review · awaiting your OK', hint:'Final video is ready for your OK.', go:'GO — approve', links:['finalUrl'] }
+    'Review (awaiting founder)': { tag:'Ready to publish', hint:'Final video is ready. Publish marks it as Published.', go:'Publish', links:['finalUrl'], publish:true }
   };
   var DONE_STAGES = { 'Published':1, 'Archived':1 };
   var ACTION_BN = { GO:'GO', PUBLISHED:'PUBLISHED', HOLD:'HOLD' };
@@ -350,7 +461,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   var rows = [], loaded = false, busy = false, lastOk = 0, loadErr = '';
   var view = lsGet(LS.view, 'list') === 'board' ? 'board' : 'list';
   var pageFilter = lsGet(LS.page, 'ALL');
-  var stageFilter = lsGet(LS.stage, 'ALL');
+  var stageFilter = normStage(lsGet(LS.stage, 'ALL'));
   var staleOnly = lsGet(LS.stale, '0') === '1';
   var query = '';
   var openIdx = -1, queueAll = false;
@@ -470,6 +581,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     return assetLink(r.scriptUrl, 'Script') + assetLink(r.imagesUrl, 'Images') + assetLink(r.clipsUrl, 'Clips') + assetLink(r.finalUrl, 'Final video');
   }
   function goBtn(m, sm) {
+    if (m.r.stage === RTP) return '<button type="button" class="btn ' + (sm ? 'sm ' : '') + 'primary" data-act="PUBLISHED" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>Publish</button>';
     var sent = m.r.action === 'GO';
     var cls = 'btn ' + (sm ? 'sm ' : '') + (m.gate ? 'primary' : 'ghost');
     return '<button type="button" class="' + cls + '" data-act="GO" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>' + (sent ? 'GO sent ✓' : (m.gate ? esc(m.gate.go) : 'GO')) + '</button>';
@@ -526,7 +638,9 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
         '<div class="hint">' + (pg ? '<span class="pg">' + esc(pg) + '</span> ' : '') + '<span class="mono">' + esc(r.videoId || r.oldName || '') + '</span> · ' + esc(g.hint) + '</div>' +
         '<div class="qa">' + links + '<span class="grow"></span>' +
           '<button type="button" class="btn sm ghost" data-act="HOLD" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>Hold</button>' +
-          '<button type="button" class="btn sm primary" data-act="GO" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>' + (sent ? 'GO sent ✓' : esc(g.go)) + '</button>' +
+          (g.publish
+            ? '<button type="button" class="btn sm primary" data-act="PUBLISHED" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>Publish</button>'
+            : '<button type="button" class="btn sm primary" data-act="GO" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>' + (sent ? 'GO sent ✓' : esc(g.go)) + '</button>') +
         '</div></div>';
     }).join('') + '</div>' + (all.length > lim ? '<div style="margin-top:12px"><button type="button" class="btn sm ghost" id="q-more">' + (queueAll ? 'Show fewer' : 'Show all ' + all.length) + '</button></div>' : '');
   }
@@ -611,7 +725,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     var r = m.r, pg = pageOf(r), cur = FLOW.indexOf(r.stage), upd = splitUpdate(r.lastUpdate);
     var steps = FLOW.map(function (s, k) {
       var cls = r.stage === 'Archived' ? 'done' : (k < cur ? 'done' : k === cur ? 'cur' : '');
-      return '<div class="step ' + cls + '"><span class="nd">' + (cls === 'done' ? ic('check') : '') + '</span><span>' + esc(s === 'Review (awaiting founder)' ? 'Review (awaiting you)' : s) + '</span>' + (GATE[s] ? '<span class="gt">your GO</span>' : '') + '</div>';
+      return '<div class="step ' + cls + '"><span class="nd">' + (cls === 'done' ? ic('check') : '') + '</span><span>' + esc(SHORT[s] || s) + '</span>' + (GATE[s] ? '<span class="gt">your GO</span>' : '') + '</div>';
     }).join('');
     var extra = '';
     if (safeUrl(r.sourceUrl) || safeUrl(r.cutUrl)) extra = assetLink(r.sourceUrl, 'Source') + assetLink(r.cutUrl, 'Cut folder');
@@ -622,7 +736,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
         '<h2>' + esc(r.title || r.oldName || '—') + '</h2><div class="mono" style="color:var(--muted);margin-top:6px">' + esc(idBits(r)) + (r.scenes !== '' && r.scenes != null ? ' · ' + esc(r.scenes) + ' scenes' : '') + '</div></div>' +
         '<button type="button" class="x" id="d-close" aria-label="Close">' + ic('x') + '</button></div>' +
       '<div class="db">' +
-        (m.gate ? '<div class="hist" style="border-color:var(--lime-b);background:var(--lime-a)"><div class="when" style="color:var(--lime)">' + esc(m.gate.tag) + '</div>' + esc(m.gate.hint) + '</div>' : '') +
+        (m.gate ? '<div class="hist" style="border-color:var(--lime-b);background:var(--lime-a)"><div class="when" style="color:var(--lime-t)">' + esc(m.gate.tag) + '</div>' + esc(m.gate.hint) + '</div>' : '') +
         '<div><h4>Progress</h4><div class="stepper">' + steps + '</div></div>' +
         '<div><h4>Assets</h4><div class="agrid">' + assetLink(r.scriptUrl, 'Script doc') + assetLink(r.imagesUrl, 'Images') + assetLink(r.clipsUrl, 'Clips') + assetLink(r.finalUrl, 'Final video') + extra + '</div></div>' +
         '<div><h4>Latest update</h4><div class="hist"><div class="when">' + esc(upd.when || '—') + ' · Dhaka</div>' + esc(upd.what || (r.lastUpdate ? '' : 'No update recorded yet')) +
@@ -630,8 +744,10 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
         notes +
       '</div>' +
       '<div class="df">' +
-        '<button type="button" class="btn ' + (m.gate ? 'primary' : '') + cA('GO') + '" data-act="GO" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>' + esc(m.gate ? m.gate.go : 'GO') + '</button>' +
-        '<button type="button" class="btn accent' + cA('PUBLISHED') + '" data-act="PUBLISHED" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>PUBLISHED</button>' +
+        (r.stage === RTP
+          ? '<button type="button" class="btn primary" data-act="PUBLISHED" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>Publish</button>'
+          : '<button type="button" class="btn ' + (m.gate ? 'primary' : '') + cA('GO') + '" data-act="GO" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>' + esc(m.gate ? m.gate.go : 'GO') + '</button>' +
+            '<button type="button" class="btn accent' + cA('PUBLISHED') + '" data-act="PUBLISHED" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>PUBLISHED</button>') +
         '<button type="button" class="btn danger' + cA('HOLD') + '" data-act="HOLD" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>HOLD</button>' +
         (r.stage === 'Archived' ? '<button type="button" class="btn danger" data-del="' + m.i + '"' + (busy ? ' disabled' : '') + '>Delete</button>' : '') +
       '</div>';
@@ -656,7 +772,10 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     if (busy) return;
     var row = rows[index];
     if (!row || !row.oldName) { toast('এই সারির Old name খালি, সেট করা যাবে না।', true); return; }
-    confirmDlg(ACTION_BN[action] + ' সেট করবেন?', '"' + row.oldName + '"-এ ' + ACTION_BN[action] + ' সেট করবেন?', ACTION_BN[action], action === 'HOLD').then(function (ok) {
+    var dlg = action === 'PUBLISHED'
+      ? confirmDlg('Publish করবেন?', '"' + row.oldName + '"-কে Published হিসেবে মার্ক করবেন?', 'Publish', false)
+      : confirmDlg(ACTION_BN[action] + ' সেট করবেন?', '"' + row.oldName + '"-এ ' + ACTION_BN[action] + ' সেট করবেন?', ACTION_BN[action], action === 'HOLD');
+    dlg.then(function (ok) {
       if (!ok) return;
       busy = true; render();
       api({ api:'action', key:ACCESS_KEY, oldName:row.oldName, action:action }).then(function () {
@@ -690,7 +809,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   function loadRows(quiet) {
     if (!ACCESS_KEY) { noKey(); return Promise.resolve(); }
     return api({ api:'rows', key:ACCESS_KEY }).then(function (data) {
-      rows = data || []; loaded = true; loadErr = ''; lastOk = Date.now(); buildModel(); setRefreshed(true); if (!busy) render();
+      rows = (data || []).map(function (r) { if (r && typeof r === 'object') r.stage = normStage(r.stage); return r; }); loaded = true; loadErr = ''; lastOk = Date.now(); buildModel(); setRefreshed(true); if (!busy) render();
     }).catch(function (err) {
       if (err && err.denied) { noKey(); return; }
       loadErr = err && err.message ? err.message : String(err); setRefreshed(false); render();
@@ -745,6 +864,22 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   setInterval(tick, 5 * 60000);
   setInterval(function () { if (!busy && ACCESS_KEY) loadRows(true); }, 60000);
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && !busy && ACCESS_KEY) loadRows(true); });
+
+  /* ---------- theme toggle (White/Light default, persisted in sr1_theme) ---------- */
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    var dark = t === 'dark', b = $('theme-btn');
+    b.innerHTML = '<svg class="ic"><use href="#i-' + (dark ? 'sun' : 'moon') + '"/></svg>';
+    b.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+    b.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', dark ? '#0E1012' : '#F7F8FA');
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  $('theme-btn').addEventListener('click', function () {
+    var t = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    lsSet('sr1_theme', t); applyTheme(t);
+  });
 
   $('clock-time').textContent = dhakaTime.format(new Date());
   if (!ACCESS_KEY) noKey(); else loadRows();
