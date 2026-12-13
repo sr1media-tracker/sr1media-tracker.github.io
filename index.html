@@ -448,6 +448,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   var GATE = {
     'Script': { tag:'Script · awaiting GO', hint:'Script is ready. GO sends it to Image Gen.', go:'GO', links:['scriptUrl'] },
     'Image Done': { tag:'Images done · awaiting GO', hint:'Images are ready. GO sends it on to Video Gen.', go:'GO', links:['imagesUrl'] },
+    'Video Done': { tag:'Video done · awaiting GO', hint:'Clips are ready. GO sends them on to Editor 1.', go:'GO', links:['clipsUrl'] },
     'Review (awaiting founder)': { tag:'Ready to publish', hint:'Final video is ready. Publish marks it as Published.', go:'Publish', links:['finalUrl'], publish:true }
   };
   var DONE_STAGES = { 'Published':1, 'Archived':1 };
@@ -630,7 +631,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     }
     $('queue').innerHTML = '<div class="qgrid">' + q.map(function (m) {
       var r = m.r, g = m.gate, pg = pageOf(r), sent = r.action === 'GO';
-      var links = g.links.map(function (k) { return assetLink(r[k], k === 'scriptUrl' ? 'Open script' : k === 'imagesUrl' ? 'Open images' : 'Watch final video'); }).join('');
+      var links = g.links.map(function (k) { return assetLink(r[k], k === 'scriptUrl' ? 'Open script' : k === 'imagesUrl' ? 'Open images' : k === 'clipsUrl' ? 'Open clips' : 'Watch final video'); }).join('');
       if (r.stage !== 'Script') links += assetLink(r.scriptUrl, 'Script');
       return '<div class="qcard" data-open="' + m.i + '" tabindex="0">' +
         '<div class="why"><span>' + esc(g.tag) + '</span>' + ageHtml(m) + '</div>' +
