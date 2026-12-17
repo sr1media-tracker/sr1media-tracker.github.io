@@ -663,13 +663,14 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     });
     if (cnt['Archived']) html += '<button type="button" class="stp' + (stageFilter === 'Archived' ? ' active' : '') + '" data-stage="Archived" style="--c:#8B94A1"><span class="n">' + cnt['Archived'] + '</span><span class="l">Archived</span><span class="bar"><i style="width:' + Math.round(cnt['Archived'] / max * 100) + '%"></i></span></button>';
     $('strip').innerHTML = html;
-    // page chips (P01 + P02 are always offered; P02 is ready before it has videos)
-    var seen = { P01:1, P02:1 }; model.forEach(function (m) { var p = pageOf(m.r); if (p) seen[p] = 1; });
-    var pages = Object.keys(seen).sort();
+    // page chips (MP01, P02, P03 are always offered, in that order; a page with no videos yet shows 'ready')
+    var PAGE_ORDER = ['MP01', 'P02', 'P03'];
+    var seen = { MP01:1, P02:1, P03:1 }; model.forEach(function (m) { var p = pageOf(m.r); if (p) seen[p] = 1; });
+    var pages = Object.keys(seen).sort(function (a, b) { var ia = PAGE_ORDER.indexOf(a), ib = PAGE_ORDER.indexOf(b); if (ia < 0) ia = 99; if (ib < 0) ib = 99; return ia !== ib ? ia - ib : (a < b ? -1 : a > b ? 1 : 0); });
     var pc = { ALL:0 }; model.forEach(function (m) { if (matchStage(m) && matchSearch(m) && matchStale(m)) { pc.ALL++; var p = pageOf(m.r); if (p) pc[p] = (pc[p] || 0) + 1; } });
     var ch = '<button type="button" class="chip' + (pageFilter === 'ALL' ? ' active' : '') + '" data-page="ALL">All pages <span class="pill">' + pc.ALL + '</span></button>';
     pages.forEach(function (p) {
-      var n = pc[p] || 0, ready = p === 'P02' && !n && !model.some(function (m) { return pageOf(m.r) === 'P02'; });
+      var n = pc[p] || 0, ready = !model.some(function (m) { return pageOf(m.r) === p; });
       ch += '<button type="button" class="chip' + (pageFilter === p ? ' active' : '') + '" data-page="' + esc(p) + '">' + esc(p) + (ready ? ' <span class="tag">ready</span>' : ' <span class="pill">' + n + '</span>') + '</button>';
     });
     $('pages').innerHTML = ch;
@@ -689,9 +690,9 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     if (query) label += ' · “' + query + '”';
     cl.textContent = label;
     if (!vis.length) {
-      var p2 = pageFilter === 'P02' && !model.some(function (m) { return pageOf(m.r) === 'P02'; });
-      c.innerHTML = '<div class="empty"><div class="lock" style="border:0;background:none;padding:0"><div class="li">' + ic('inbox') + '</div></div><h3>' + (p2 ? 'P02 is ready' : 'No videos match') + '</h3><div>' +
-        (p2 ? 'Its tab is set up. Videos will show here as soon as P02 tasks start flowing.' : 'Try clearing the search or switching the stage / page filter.') + '</div></div>';
+      var p2 = pageFilter !== 'ALL' && !model.some(function (m) { return pageOf(m.r) === pageFilter; });
+      c.innerHTML = '<div class="empty"><div class="lock" style="border:0;background:none;padding:0"><div class="li">' + ic('inbox') + '</div></div><h3>' + (p2 ? esc(pageFilter) + ' is ready' : 'No videos match') + '</h3><div>' +
+        (p2 ? 'Its tab is set up. Videos will show here as soon as ' + esc(pageFilter) + ' tasks start flowing.' : 'Try clearing the search or switching the stage / page filter.') + '</div></div>';
       return;
     }
     if (view === 'board') { c.innerHTML = boardHtml(vis); return; }
