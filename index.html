@@ -342,6 +342,12 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
 :root[data-theme="light"] .mbox{border-color:#E5E7EB;box-shadow:0 30px 80px rgba(17,19,21,.22)}
 :root[data-theme="light"] .toast{background:#111315;border-color:#111315;color:#FFFFFF;box-shadow:0 14px 40px rgba(17,19,21,.25)}
 :root[data-theme="light"] .toast.err{background:#FEF2F2;border-color:rgba(220,38,38,.45);color:#991B1B}
+/* MP/CP page colors (Salman, Dec 18 2026): MP* = Master Project purple, CP* = Client Project green */
+.pdot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.chip[data-kind="mp"] .pdot{background:#8B5CF6}
+.chip[data-kind="cp"] .pdot{background:#22C55E}
+.pg.pg-mp{border-color:rgba(139,92,246,.55);box-shadow:inset 3px 0 0 #8B5CF6;padding-left:9px}
+.pg.pg-cp{border-color:rgba(34,197,94,.55);box-shadow:inset 3px 0 0 #22C55E;padding-left:9px}
 
 </style>
 </head>
@@ -461,7 +467,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   var rows = [], loaded = false, busy = false, lastOk = 0, loadErr = '';
   var view = lsGet(LS.view, 'list') === 'board' ? 'board' : 'list';
-  var pageFilter = lsGet(LS.page, 'ALL');
+  var pageFilter = lsGet(LS.page, 'ALL'); pageFilter = ({ P02: 'CP02', P03: 'CP03' })[pageFilter] || pageFilter;
   var stageFilter = normStage(lsGet(LS.stage, 'ALL'));
   var staleOnly = lsGet(LS.stale, '0') === '1';
   var query = '';
@@ -510,7 +516,9 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     if (active && age != null) lvl = age >= HOT_H * 3600e3 ? 2 : age >= WARN_H * 3600e3 ? 1 : 0;
     return { r:r, i:i, t:t, age:age, active:active, lvl:lvl, gate:GATE[r.stage] || null };
   }
-  function pageOf(r) { return r && r.page ? String(r.page).replace(/^\s+|\s+$/g, '') : ''; }
+  var PAGE_ALIAS = { P02: 'CP02', P03: 'CP03' };
+  function pageOf(r) { var p = r && r.page ? String(r.page).replace(/^\s+|\s+$/g, '').toUpperCase() : ''; return PAGE_ALIAS[p] || p; }
+  function pageKind(p) { p = String(p || '').toUpperCase(); return /^MP\d/.test(p) ? 'mp' : (/^CP\d/.test(p) ? 'cp' : ''); }
 
   /* ---------- API ---------- */
   function api(params) {
@@ -594,7 +602,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     var sub = [scenes, upd.what || upd.when].filter(Boolean).join(' · ');
     var pg = pageOf(r);
     return '<article class="vrow' + (m.gate ? ' gate' : '') + (r.stage === 'Archived' ? ' dim' : '') + '" data-open="' + m.i + '" tabindex="0">' +
-      '<div class="c-id">' + (pg ? '<span class="pg">' + esc(pg) + '</span>' : '') + '<span class="mono" title="' + esc(idBits(r)) + '">' + esc(idBits(r) || '—') + '</span></div>' +
+      '<div class="c-id">' + (pg ? '<span class="pg' + (pageKind(pg) ? ' pg-' + pageKind(pg) : '') + '">' + esc(pg) + '</span>' : '') + '<span class="mono" title="' + esc(idBits(r)) + '">' + esc(idBits(r) || '—') + '</span></div>' +
       '<div class="c-title"><div class="t">' + esc(r.title || r.oldName || '—') + '</div><div class="sub">' + esc(sub) + (r.action ? ' · <span class="gosent">now: ' + esc(r.action) + '</span>' : '') + '</div></div>' +
       '<div class="c-stage">' + badge(r.stage) + '</div>' +
       '<div class="c-age">' + ageHtml(m) + '</div>' +
@@ -605,7 +613,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
   function kcardHtml(m) {
     var r = m.r, pg = pageOf(r);
     return '<div class="kcard' + (r.stage === 'Archived' ? ' dim' : '') + '" data-open="' + m.i + '" tabindex="0">' +
-      '<div class="r">' + (pg ? '<span class="pg">' + esc(pg) + '</span>' : '<span></span>') + ageHtml(m) + '</div>' +
+      '<div class="r">' + (pg ? '<span class="pg' + (pageKind(pg) ? ' pg-' + pageKind(pg) : '') + '">' + esc(pg) + '</span>' : '<span></span>') + ageHtml(m) + '</div>' +
       '<div class="t">' + esc(r.title || r.oldName || '—') + '</div>' +
       '<div class="r"><span class="mono" style="color:var(--dim)">' + esc(r.videoId || r.oldName || '') + '</span>' + (m.gate ? goBtn(m, true) : '') + '</div>' +
     '</div>';
@@ -636,7 +644,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
       return '<div class="qcard" data-open="' + m.i + '" tabindex="0">' +
         '<div class="why"><span>' + esc(g.tag) + '</span>' + ageHtml(m) + '</div>' +
         '<div class="ttl">' + esc(r.title || r.oldName) + '</div>' +
-        '<div class="hint">' + (pg ? '<span class="pg">' + esc(pg) + '</span> ' : '') + '<span class="mono">' + esc(r.videoId || r.oldName || '') + '</span> · ' + esc(g.hint) + '</div>' +
+        '<div class="hint">' + (pg ? '<span class="pg' + (pageKind(pg) ? ' pg-' + pageKind(pg) : '') + '">' + esc(pg) + '</span> ' : '') + '<span class="mono">' + esc(r.videoId || r.oldName || '') + '</span> · ' + esc(g.hint) + '</div>' +
         '<div class="qa">' + links + '<span class="grow"></span>' +
           '<button type="button" class="btn sm ghost" data-act="HOLD" data-i="' + m.i + '"' + (busy ? ' disabled' : '') + '>Hold</button>' +
           (g.publish
@@ -663,15 +671,16 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     });
     if (cnt['Archived']) html += '<button type="button" class="stp' + (stageFilter === 'Archived' ? ' active' : '') + '" data-stage="Archived" style="--c:#8B94A1"><span class="n">' + cnt['Archived'] + '</span><span class="l">Archived</span><span class="bar"><i style="width:' + Math.round(cnt['Archived'] / max * 100) + '%"></i></span></button>';
     $('strip').innerHTML = html;
-    // page chips (MP01, P02, P03 are always offered, in that order; a page with no videos yet shows 'ready')
-    var PAGE_ORDER = ['MP01', 'P02', 'P03'];
-    var seen = { MP01:1, P02:1, P03:1 }; model.forEach(function (m) { var p = pageOf(m.r); if (p) seen[p] = 1; });
+    // page chips (MP01, CP02, CP03 are always offered, in that order; a page with no videos yet shows 'ready')
+    var PAGE_ORDER = ['MP01', 'CP02', 'CP03'];
+    // MP* = Master Project (purple dot), CP* = Client Project (green dot); legacy P02/P03 map to CP02/CP03
+    var seen = { MP01:1, CP02:1, CP03:1 }; model.forEach(function (m) { var p = pageOf(m.r); if (p) seen[p] = 1; });
     var pages = Object.keys(seen).sort(function (a, b) { var ia = PAGE_ORDER.indexOf(a), ib = PAGE_ORDER.indexOf(b); if (ia < 0) ia = 99; if (ib < 0) ib = 99; return ia !== ib ? ia - ib : (a < b ? -1 : a > b ? 1 : 0); });
     var pc = { ALL:0 }; model.forEach(function (m) { if (matchStage(m) && matchSearch(m) && matchStale(m)) { pc.ALL++; var p = pageOf(m.r); if (p) pc[p] = (pc[p] || 0) + 1; } });
     var ch = '<button type="button" class="chip' + (pageFilter === 'ALL' ? ' active' : '') + '" data-page="ALL">All pages <span class="pill">' + pc.ALL + '</span></button>';
     pages.forEach(function (p) {
       var n = pc[p] || 0, ready = !model.some(function (m) { return pageOf(m.r) === p; });
-      ch += '<button type="button" class="chip' + (pageFilter === p ? ' active' : '') + '" data-page="' + esc(p) + '">' + esc(p) + (ready ? ' <span class="tag">ready</span>' : ' <span class="pill">' + n + '</span>') + '</button>';
+      ch += '<button type="button" class="chip' + (pageFilter === p ? ' active' : '') + '" data-page="' + esc(p) + '"' + (pageKind(p) ? ' data-kind="' + pageKind(p) + '"' : '') + '">' + (pageKind(p) ? '<i class="pdot"></i>' : '') + esc(p) + (ready ? ' <span class="tag">ready</span>' : ' <span class="pill">' + n + '</span>') + '</button>';
     });
     $('pages').innerHTML = ch;
     $('stale-btn').className = 'chip toggle' + (staleOnly ? ' active' : '');
@@ -734,7 +743,7 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px calc(48px + var(--safe-b))
     var notes = r.notes ? '<div><h4>Notes</h4><div class="hist">' + esc(r.notes) + '</div></div>' : '';
     var cA = function (a) { return r.action === a ? ' on' : ''; };
     d.innerHTML =
-      '<div class="dh"><div style="min-width:0"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' + (pg ? '<span class="pg">' + esc(pg) + '</span>' : '') + badge(r.stage) + ageHtml(m) + '</div>' +
+      '<div class="dh"><div style="min-width:0"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' + (pg ? '<span class="pg' + (pageKind(pg) ? ' pg-' + pageKind(pg) : '') + '">' + esc(pg) + '</span>' : '') + badge(r.stage) + ageHtml(m) + '</div>' +
         '<h2>' + esc(r.title || r.oldName || '—') + '</h2><div class="mono" style="color:var(--muted);margin-top:6px">' + esc(idBits(r)) + (r.scenes !== '' && r.scenes != null ? ' · ' + esc(r.scenes) + ' scenes' : '') + '</div></div>' +
         '<button type="button" class="x" id="d-close" aria-label="Close">' + ic('x') + '</button></div>' +
       '<div class="db">' +
